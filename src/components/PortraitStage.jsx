@@ -65,7 +65,7 @@ export default function PortraitStage({ stance, onStanceChange }) {
           <div id="stage-portrait" className="absolute inset-0">
             <img
               id="portrait-four-legs"
-              src="/images/image_1.png"
+              src="./images/image_1.png"
               alt="Retrato de cuerpo completo de Shinguetzu, perra negra mestiza de Pastor Belga Malinois y Calupoh en postura de cuatro patas"
               className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-500 ease-out ${
                 isFour ? 'opacity-100' : 'opacity-0 pointer-events-none'
@@ -73,7 +73,7 @@ export default function PortraitStage({ stance, onStanceChange }) {
             />
             <img
               id="portrait-two-legs"
-              src="/images/image_2.png"
+              src="./images/image_2.png"
               alt="Retrato de cuerpo completo de Shinguetzu parada erguida sobre sus dos patas traseras"
               className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-500 ease-out ${
                 !isFour ? 'opacity-100' : 'opacity-0 pointer-events-none'
