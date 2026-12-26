@@ -1,4 +1,5 @@
 import { PROFILE_SPECS } from '../data/shinguetzu.js';
+import ShareSectionButton from './ShareSectionButton.jsx';
 
 export default function ProfileSection() {
   return (
@@ -6,12 +7,15 @@ export default function ProfileSection() {
       id="section-profile"
       className="editorial-reveal pb-gutter-xl lg:pb-section flex flex-col gap-gutter-lg scroll-mt-8"
     >
-      <h2
-        className="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance"
-        data-design-text-token="headline-lg"
-      >
-        Perfil e Identificación
-      </h2>
+      <div className="flex flex-wrap items-center justify-between gap-gutter-sm">
+        <h2
+          className="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance"
+          data-design-text-token="headline-lg"
+        >
+          Perfil e Identificación
+        </h2>
+        <ShareSectionButton sectionId="section-profile" label="Perfil e Identificación" />
+      </div>
 
       <div className="flex flex-col gap-gutter-md">
         <div className="flex flex-wrap items-center gap-gutter-sm">
@@ -58,7 +62,7 @@ export default function ProfileSection() {
       </div>
 
       {/* Aviso importante si alguien la encuentra */}
-      <div className="bg-light-surface-container-low border border-light-primary rounded-sm p-gutter-md flex items-start gap-gutter-md">
+      <div className="editorial-hover-box bg-light-surface-container-low border border-light-primary rounded-sm p-gutter-md flex items-start gap-gutter-md">
         <span className="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">
           campaign
         </span>

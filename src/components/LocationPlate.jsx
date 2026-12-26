@@ -54,13 +54,13 @@ export default function LocationPlate() {
             className="font-mono text-mono-sm uppercase text-light-primary px-gutter-sm py-gutter-xs border border-light-outline-variant rounded-sm bg-light-surface shrink-0"
             data-design-text-token="mono-sm"
           >
-            *
+            SEC. 06
           </span>
         </div>
 
         {/* Interactive Map Visual Body */}
         <div id="stage-location" className="bg-light-surface p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-md">
-          <div className="relative w-full aspect-[4/3] min-h-[340px] border border-light-outline-variant rounded-sm overflow-hidden bg-light-surface-container-lowest">
+          <div className="relative w-full aspect-[4/3] min-h-[260px] lg:min-h-[340px] border border-light-outline-variant rounded-sm overflow-hidden bg-light-surface-container-lowest">
             <div
               id="leaflet-zone-map"
               ref={mapContainerRef}
@@ -78,7 +78,7 @@ export default function LocationPlate() {
             </div>
           </div>
 
-          <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+          <div className="editorial-hover-box bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
             <div className="flex items-center gap-gutter-xs min-w-0">
               <span className="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">
                 shield

@@ -1,4 +1,5 @@
 import { DIMENSIONS_TABLE } from '../data/shinguetzu.js';
+import ShareSectionButton from './ShareSectionButton.jsx';
 
 export default function DimensionsSection({ stance, onStanceChange }) {
   const isFour = stance === '4';
@@ -16,12 +17,15 @@ export default function DimensionsSection({ stance, onStanceChange }) {
       className="editorial-reveal py-gutter-xl lg:py-section flex flex-col gap-gutter-lg scroll-mt-8"
     >
       <div className="flex flex-col gap-gutter-sm">
-        <h2
-          className="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance"
-          data-design-text-token="headline-lg"
-        >
-          Medidas Físicas
-        </h2>
+        <div className="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <h2
+            className="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance"
+            data-design-text-token="headline-lg"
+          >
+            Medidas Físicas
+          </h2>
+          <ShareSectionButton sectionId="section-dimensions" label="Medidas Físicas" />
+        </div>
         <p className="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
           Medidas aproximadas en postura natural de cuatro patas y erguida sobre dos patas (pendientes de confirmar con cinta métrica). Selecciona una postura para alternar los marcadores del retrato.
         </p>

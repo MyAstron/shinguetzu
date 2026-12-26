@@ -3,7 +3,7 @@ import { MEDICAL_TIMELINE } from '../data/shinguetzu.js';
 export default function MedicalPlate() {
   return (
     <div className="lg:col-span-6 lg:sticky lg:top-[32px]">
-      <div className="w-full bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden">
+      <div className="editorial-hover-box w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
         {/* Top Frame Metadata Bar */}
         <div className="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm border-b border-light-outline-variant bg-light-surface-container-lowest">
           <div className="flex items-center gap-gutter-sm min-w-0">
@@ -23,7 +23,7 @@ export default function MedicalPlate() {
         {/* Clinical Record Visual Body */}
         <div id="stage-medical" className="bg-light-surface p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-md">
           {/* Veterinary Header Card */}
-          <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+          <div className="editorial-hover-box bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
             <div className="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
               <span className="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">
                 Ficha Clínica · Shinguetzu
@@ -36,7 +36,7 @@ export default function MedicalPlate() {
             </div>
 
             {/* Flea/Tick Highlight */}
-            <div className="bg-light-surface-container-low border border-light-primary rounded-sm p-gutter-md flex flex-col gap-gutter-sm">
+            <div className="editorial-hover-box bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex flex-col gap-gutter-sm">
               <div className="flex items-center justify-between gap-gutter-sm">
                 <span className="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">
                   Antipulgas Activo
@@ -58,7 +58,7 @@ export default function MedicalPlate() {
           </div>
 
           {/* Vaccine & Clinical Timeline */}
-          <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+          <div className="editorial-hover-box bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
             <span className="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">
               Línea de Tiempo Preventiva
             </span>
@@ -85,7 +85,7 @@ export default function MedicalPlate() {
           </div>
 
           {/* Vet Contact Strip */}
-          <div className="bg-light-surface-container-low border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+          <div className="editorial-hover-box bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
             <span className="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
               Vet. Adrian Obregón
             </span>

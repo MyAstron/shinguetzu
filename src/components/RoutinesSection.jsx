@@ -1,16 +1,20 @@
 import { ROUTINE_TIMELINE } from '../data/shinguetzu.js';
+import ShareSectionButton from './ShareSectionButton.jsx';
 
 export default function RoutinesSection() {
   return (
     <div className="lg:col-span-6">
       <section id="section-cycles" className="editorial-reveal flex flex-col gap-gutter-lg scroll-mt-8">
         <div className="flex flex-col gap-gutter-sm">
-          <h2
-            className="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance"
-            data-design-text-token="headline-lg"
-          >
-            Alimentación, Sueño y Paseos
-          </h2>
+          <div className="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <h2
+              className="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance"
+              data-design-text-token="headline-lg"
+            >
+              Alimentación, Sueño y Paseos
+            </h2>
+            <ShareSectionButton sectionId="section-cycles" label="Alimentación, Sueño y Paseos" />
+          </div>
           <p className="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
             Ritmo diario constante con dos comidas principales, complementos naturales y paseos adaptados a su energía y temperamento.
           </p>

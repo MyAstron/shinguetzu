@@ -1,7 +1,7 @@
 export default function RoutinesPlate() {
   return (
     <div className="lg:col-span-6 lg:sticky lg:top-[32px]">
-      <div className="w-full bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden">
+      <div className="editorial-hover-box w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
         {/* Top Frame Metadata Bar */}
         <div className="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm border-b border-light-outline-variant bg-light-surface-container-lowest">
           <div className="flex items-center gap-gutter-sm min-w-0">
@@ -21,7 +21,7 @@ export default function RoutinesPlate() {
         {/* Routines Visual Body */}
         <div id="stage-cycles" className="bg-light-surface p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-md">
           {/* Top: Minimalist Dog Food Bowl Visual */}
-          <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+          <div className="editorial-hover-box bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
             <div className="flex items-center justify-between gap-gutter-sm">
               <span className="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">
                 Nutrición Diaria
@@ -52,7 +52,7 @@ export default function RoutinesPlate() {
           </div>
 
           {/* Middle: Sleep Cycle Indicator Graphic */}
-          <div className="bg-light-surface-container-low border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+          <div className="editorial-hover-box bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
             <div className="flex items-center justify-between gap-gutter-sm">
               <span className="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">
                 Ciclo de Sueño Nocturno
@@ -81,7 +81,7 @@ export default function RoutinesPlate() {
           </div>
 
           {/* Bottom: Walk Schedule Badge */}
-          <div className="bg-light-surface-container-lowest border border-light-primary rounded-sm p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div className="editorial-hover-box bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex items-center justify-between gap-gutter-md">
             <div className="flex flex-col gap-gutter-xs">
               <span className="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">
                 Rutina de Paseos

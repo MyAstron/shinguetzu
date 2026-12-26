@@ -1,23 +1,27 @@
 import { MEDICAL_CARDS } from '../data/shinguetzu.js';
+import ShareSectionButton from './ShareSectionButton.jsx';
 
 export default function MedicalSection() {
   return (
     <div className="lg:col-span-6">
       <section id="section-medical" className="editorial-reveal flex flex-col gap-gutter-lg scroll-mt-8">
         <div className="flex flex-col gap-gutter-sm">
-          <h2
-            className="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance"
-            data-design-text-token="headline-lg"
-          >
-            Vacunas y Antipulgas
-          </h2>
+          <div className="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <h2
+              className="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance"
+              data-design-text-token="headline-lg"
+            >
+              Vacunas y Antipulgas
+            </h2>
+            <ShareSectionButton sectionId="section-medical" label="Vacunas y Antipulgas" />
+          </div>
           <p className="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
             Control preventivo vigente y contacto veterinario de cabecera.
           </p>
         </div>
 
         {/* Highlighted Flea & Tick Treatment Badge */}
-        <div className="bg-light-surface-container-low border border-light-primary rounded-sm p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div className="editorial-hover-box bg-light-surface-container-low border border-light-primary rounded-sm p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
           <div className="flex flex-col gap-gutter-xs">
             <span className="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">
               Último Tratamiento Antipulgas

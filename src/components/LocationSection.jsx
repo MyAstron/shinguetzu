@@ -1,14 +1,19 @@
+import ShareSectionButton from './ShareSectionButton.jsx';
+
 export default function LocationSection() {
   return (
     <div className="lg:col-span-6">
       <section id="section-location" className="editorial-reveal flex flex-col gap-gutter-lg scroll-mt-8">
         <div className="flex flex-col gap-gutter-sm">
-          <h2
-            className="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance"
-            data-design-text-token="headline-lg"
-          >
-            Zona de Residencia y Dueño
-          </h2>
+          <div className="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <h2
+              className="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance"
+              data-design-text-token="headline-lg"
+            >
+              Zona de Residencia y Dueño
+            </h2>
+            <ShareSectionButton sectionId="section-location" label="Zona de Residencia y Dueño" />
+          </div>
           <p className="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
             Zona 8 de Mixco, San Cristóbal 2. Avenida principal libre (sin garita ni portón de entrada), frente a un edificio de apartamentos verde y al par de una barbería.
           </p>
@@ -85,7 +90,7 @@ export default function LocationSection() {
         </article>
 
         {/* Backup Contact Row */}
-        <div className="border border-light-outline-variant rounded-sm px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md bg-light-surface-container-lowest">
+        <div className="editorial-hover-box border border-light-outline-variant rounded-sm px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md bg-light-surface-container-lowest">
           <div className="flex flex-col gap-gutter-xs">
             <span className="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">
               Contacto de Respaldo

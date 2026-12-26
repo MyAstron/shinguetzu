@@ -1,12 +1,9 @@
-import { useState } from 'react';
 import { VOICE_COMMANDS } from '../data/shinguetzu.js';
 
 export default function CommandsPlate() {
-  const [selectedCue, setSelectedCue] = useState('relax');
-
   return (
     <div className="lg:col-span-6 lg:sticky lg:top-[32px]">
-      <div className="w-full bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden">
+      <div className="editorial-hover-box w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
         {/* Top Frame Metadata Bar */}
         <div className="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm border-b border-light-outline-variant bg-light-surface-container-lowest">
           <div className="flex items-center gap-gutter-sm min-w-0">
@@ -25,7 +22,7 @@ export default function CommandsPlate() {
 
         {/* Commands Visual Body */}
         <div id="stage-commands" className="bg-light-surface p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-md">
-          <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-xs">
+          <div className="editorial-hover-box bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-xs">
             <div className="flex items-center justify-between gap-gutter-sm">
               <span className="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">
                 Guía Rápida de Voz
@@ -35,7 +32,7 @@ export default function CommandsPlate() {
               </span>
             </div>
             <p className="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
-              Toca un comando para resaltarlo. Háblale con tono calmo y firme.
+              Háblale con tono calmo y firme.
             </p>
           </div>
 
@@ -43,38 +40,21 @@ export default function CommandsPlate() {
             {VOICE_COMMANDS.map((cmd) => (
               <div
                 key={cmd.title}
-                className={`border rounded-sm p-gutter-md flex items-center justify-between gap-gutter-sm ${
-                  cmd.featured
-                    ? 'bg-light-surface-container-low border-light-primary'
-                    : 'bg-light-surface-container-lowest border-light-outline-variant'
-                }`}
+                className="editorial-hover-box bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex items-center justify-between gap-gutter-sm"
               >
                 <span className="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
                   {cmd.title}
                 </span>
                 <div className="flex flex-wrap justify-end gap-gutter-xs">
-                  {cmd.cues.map((cue) => {
-                    const isSelected = selectedCue === cue;
-                    const isDefaultHighlight = cue === 'relax' && selectedCue === 'relax';
-                    return (
-                      <button
-                        key={cue}
-                        type="button"
-                        aria-pressed={isSelected}
-                        onClick={() => setSelectedCue(cue)}
-                        className={`cmd-cue-tag px-gutter-sm py-gutter-xs rounded-full border font-mono text-mono-sm transition-colors duration-state-change ${
-                          isSelected
-                            ? isDefaultHighlight
-                              ? 'border-light-primary bg-light-secondary-container text-light-on-secondary-container hover:bg-light-primary hover:text-light-on-primary'
-                              : 'border-light-primary bg-light-primary text-light-on-primary'
-                            : 'border-light-outline-variant bg-light-surface text-light-on-surface hover:border-light-primary'
-                        }`}
-                        data-design-text-token="mono-sm"
-                      >
-                        {cue}
-                      </button>
-                    );
-                  })}
+                  {cmd.cues.map((cue) => (
+                    <span
+                      key={cue}
+                      className="cmd-cue-tag px-gutter-sm py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface font-mono text-mono-sm text-light-on-surface"
+                      data-design-text-token="mono-sm"
+                    >
+                      {cue}
+                    </span>
+                  ))}
                 </div>
               </div>
             ))}
